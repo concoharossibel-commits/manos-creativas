@@ -1,0 +1,224 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo */
+body {
+    background-image: url("../imagenes/pintura.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Capa oscura sobre la imagen */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    /* Ajusta el 0.45 si deseas más oscuridad */
+    z-index: -1;
+}
+
+/* Navegación */
+.contenedor2 {
+    position: relative;
+}
+
+.nav1,
+.nav2 {
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.contenedor2 a {
+    text-decoration: none;
+    color: rgb(249, 248, 248);
+    font-size: 1.2rem;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contenedor2 a:hover {
+    color: #f8c8ff;
+}
+
+li {
+    list-style: none;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Título */
+.titulo h2 {
+    text-align: center;
+    color: rgb(243, 237, 237);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 35px;
+    margin-top: 20px;
+    padding: 0 10px;
+}
+
+.titulo h3 {
+    text-align: center;
+    color: rgb(245, 244, 244);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 35px;
+    margin-top: 20px;
+    padding: 0 10px;
+}
+
+/* imformacion */
+.titulo p {
+    font-size: 35px;
+    color: rgb(253, 251, 251);
+    text-align: center;
+}
+
+/* imagenes de nuestros productos */
+
+.contenedor-flores {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 10px;
+    margin: 50px 50px 50px 50px;
+}
+
+.contenedor-flores .flores {
+    width: 325px;
+    height: 525px;
+    margin-top: 60px;
+    border-radius: 15px;
+}
+
+.imagen {
+    overflow: hidden;
+}
+
+.imagen img {
+    width: 200px;
+    height: 190px;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 50px 50px 50px 50px;
+    object-fit: cover;
+    transition: transform 1s ease;
+}
+
+.imagen:hover img {
+    transform: scale(1.5);
+    transition: transform 1s ease;
+    overflow: hidden;
+}
+
+.informacion {
+    text-align: left;
+}
+
+.informacion h7 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    text-align: center;
+    color: #59c7ec;
+}
+
+.informacion p {
+    font-size: 20px;
+    text-align: justify;
+    margin-bottom: 15px;
+    color: rgb(245, 243, 243);
+}
+
+.informacion ul {
+    list-style: none;
+    padding: 0;
+}
+
+.informacion li {
+    font-size: 25px;
+    color: rgb(243, 242, 242);
+}
+
+.boton a {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: #0b4472;
+    color: white;
+    font-size: 30px;
+    text-decoration: none;
+    margin: 60px 60px 60px 60px;
+}
+
+.boton:hover {
+    transform: scale(1.05);
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+    .contenedor-flores {
+        display: grid;
+        gap: 10px;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contenedor-img img {
+        width: 520px;
+    }
+
+    .contenedor-postres {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav1,
+    .nav2 {
+        display: flex;
+        gap: 25px;
+        font-size: 25px;
+    }
+
+    .contenedor2 a {
+        font-size: 25px;
+    }
+
+    .titulo h2 {
+        font-size: 50px;
+    }
+}
+
+/* Computadora */
+@media (min-width: 1024px) {
+    .contenedor-flores {
+        display: grid;
+        gap: 10px;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contenedor-postres {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .nav1,
+    .nav2 {
+        display: flex;
+        gap: 40px;
+    }
+
+    .contenedor2 a {
+        font-size: 40px;
+    }
+
+    .titulo h2 {
+        font-size: 80px;
+    }
+}

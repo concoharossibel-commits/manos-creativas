@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/pago.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <nav class="contenedor2">
+        <ul class="nav1 nav2">
+            <li>
+                <a href="index.html">💙Inicio</a>
+            </li>
+            <li>
+                <a href="llaveros.html"> ⭐Llaveros</a>
+            </li>
+            <li>
+                <a href="flores.html">🌻Flores</a>
+            </li>
+            <li>
+                <a href="muñecos.html">✨Muñecos</a>
+            </li>
+            <li>
+                <a href="velas.html">🧨Velas</a>
+            </li>
+            <div class="nav1 nav2">
+                <li>
+                    <a href="pinturas.html"> 🎨Pinturas</a>
+                </li>
+                <li>
+                    <a href="productos.html">🎀Productos</a>
+                </li>
+                <li>
+                    <a href="pulceras.html">🌼Pulceras</a>
+                </li>
+                <li>
+                    <a href="separadores.html">🌸Separadores</a>
+                </li>
+                <li>
+                    <a href="sueteres.html">💗Sueteres</a>
+                </li>
+                <li>
+                    <a href="jarones.html">🎇Jarones</a>
+                </li>
+            </div>
+        </ul>
+    </nav>
+
+    <div class="contenedor">
+        <h1>🛍️ Realizar Compra</h1>
+
+        <form>
+            <label>Nombre Completo</label>
+            <input type="text" placeholder="Ingrese su nombre" required>
+
+            <label>Correo Electrónico</label>
+            <input type="email" placeholder="Ingrese su correo" required>
+
+            <label>Teléfono</label>
+            <input type="tel" placeholder="Ingrese su teléfono" required>
+
+            <label>Dirección de Entrega</label>
+            <textarea placeholder="Ingrese su dirección"></textarea>
+
+            <label>Prenda</label>
+            <select required>
+                <option value="">Seleccione una prenda</option>
+                <option>Suéter Tejido</option>
+                <option>Blusa Tejida</option>
+                <option>Vestido Tejido</option>
+                <option>Bufanda</option>
+            </select>
+
+            <label>Cantidad</label>
+            <input type="number" min="1" value="1">
+
+            <label>Método de Pago</label>
+
+            <div class="pagos">
+                <label>
+                    <input type="radio" name="pago" required>
+                    💵 Efectivo
+                </label>
+
+                <label>
+                    <input type="radio" name="pago">
+                    💳 Tarjeta
+                </label>
+            </div>
+
+            <button type="submit">Confirmar Compra</button>
+        </form>
+    </div>
+
+</body>
+
+</html>

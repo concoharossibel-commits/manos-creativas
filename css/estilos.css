@@ -1,0 +1,149 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo */
+body {
+    background-image: url("../imagenes/tejidos.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Capa oscura sobre la imagen */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    /* Ajusta el 0.45 si deseas más oscuridad */
+    z-index: -1;
+}
+
+/* Navegación */
+.contenedor2 {
+    position: relative;
+}
+
+.nav1,
+.nav2 {
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.contenedor2 a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contenedor2 a:hover {
+    color: #f8c8ff;
+}
+
+li {
+    list-style: none;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Logo */
+.contenedor-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.contenedor-img img {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%;
+}
+
+/* Título */
+.titulo h1 {
+    text-align: center;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 90px;
+    margin-top: 20px;
+    padding: 0 10px;
+}
+
+/* Tarjetas o contenedor de postres */
+.contenedor-postres {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+h2{
+    color: white;
+    font-size: 50px;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top: 40px;
+}
+
+p{
+    color: white;
+    font-size: 25px;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top: 25px;
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+
+    .contenedor-img img {
+        width:520px;
+    }
+
+    .contenedor-postres {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav1,
+    .nav2 {
+        display: flex;
+        gap: 25px;
+        font-size: 25px;
+    }
+
+    .contenedor2 a {
+        font-size: 25px;
+    }
+}
+
+/* Computadora */
+@media (min-width: 1024px) {
+
+    .contenedor-postres {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .nav1,
+    .nav2 {
+        display: flex;
+        gap: 40px;
+    }
+
+    .contenedor2 a {
+        font-size: 40px;
+    }
+}
